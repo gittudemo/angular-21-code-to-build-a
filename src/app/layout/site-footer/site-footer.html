@@ -1,0 +1,11 @@
+<footer>
+  <div>
+    <strong>DoorCraft Studio</strong>
+    <p>Premium wooden door sets, finishes, frames, and project support.</p>
+  </div>
+  <div class="footer-links">
+    @for (item of catalog.navItems(); track item) {
+      <a [href]="'#' + item.toLowerCase()">{{ item }}</a>
+    }
+  </div>
+</footer>

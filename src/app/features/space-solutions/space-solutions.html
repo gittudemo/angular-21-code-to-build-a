@@ -1,0 +1,20 @@
+<section class="space-solutions" id="spaces">
+  <div class="space-copy">
+    <p class="eyebrow">Solutions by spaces</p>
+    <h2>Specify doors by where they need to perform.</h2>
+    <p>
+      From a warm bedroom entrance to a fire-rated exit, each project space can be
+      matched with construction, finish, and hardware that make sense for daily use.
+    </p>
+  </div>
+
+  <div class="space-grid">
+    @for (space of catalog.spaces(); track space.name) {
+      <article class="space-item">
+        <span>{{ space.name.slice(0, 2) }}</span>
+        <h3>{{ space.name }}</h3>
+        <p>{{ space.detail }}</p>
+      </article>
+    }
+  </div>
+</section>

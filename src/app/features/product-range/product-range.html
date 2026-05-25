@@ -1,0 +1,9 @@
+<section class="product-range" id="products">
+  <app-section-heading eyebrow="Product range" title="Choose the right door for the job." />
+
+  <div class="product-grid">
+    @for (product of catalog.products(); track product.title) {
+      <app-product-card [product]="product" />
+    }
+  </div>
+</section>

@@ -1,0 +1,44 @@
+<section class="contact-section" id="contact">
+  <div>
+    <p class="eyebrow">Get in touch</p>
+    <h2>Tell us about your project.</h2>
+    <p>
+      Share the space type, preferred finish, and approximate quantity. We will prepare
+      a door-set recommendation for your home or project site.
+    </p>
+  </div>
+
+  <form class="contact-form">
+    <label>
+      Name
+      <input
+        name="name"
+        [value]="inquiry.inquiry().name"
+        (input)="inquiry.updateInquiry({ name: textValue($event) })"
+        placeholder="Your name"
+      >
+    </label>
+    <label>
+      Phone or email
+      <input
+        name="contact"
+        [value]="inquiry.inquiry().contact"
+        (input)="inquiry.updateInquiry({ contact: textValue($event) })"
+        placeholder="+91 98765 43210"
+      >
+    </label>
+    <label>
+      Project type
+      <select
+        name="project"
+        [value]="inquiry.inquiry().project"
+        (change)="inquiry.updateInquiry({ project: textValue($event) })"
+      >
+        @for (space of catalog.spaces(); track space.name) {
+          <option [value]="space.name">{{ space.name }}</option>
+        }
+      </select>
+    </label>
+    <button type="button" class="button primary">Request callback</button>
+  </form>
+</section>

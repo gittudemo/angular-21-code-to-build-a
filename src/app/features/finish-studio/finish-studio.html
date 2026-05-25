@@ -1,0 +1,32 @@
+<section class="finishes" id="finishes">
+  <app-section-heading
+    eyebrow="Choose the right finish"
+    title="Warm wood, durable laminate, or a clean painted surface."
+  />
+
+  <div class="finish-layout">
+    <div class="finish-preview">
+      <div class="preview-door" [style.background]="catalog.selectedFinish().swatch">
+        <span></span>
+      </div>
+      <p>{{ catalog.selectedFinish().name }}</p>
+    </div>
+
+    <div class="finish-options">
+      @for (finish of catalog.finishes(); track finish.name) {
+        <button
+          type="button"
+          class="finish-option"
+          [class.active]="catalog.selectedFinishName() === finish.name"
+          (click)="catalog.selectFinish(finish.name)"
+        >
+          <span class="swatch" [style.background]="finish.swatch"></span>
+          <span>
+            <strong>{{ finish.name }}</strong>
+            {{ finish.description }}
+          </span>
+        </button>
+      }
+    </div>
+  </div>
+</section>
