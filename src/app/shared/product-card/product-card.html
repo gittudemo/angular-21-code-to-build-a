@@ -1,9 +1,13 @@
-<article class="product-card">
-  <img [src]="product().image" [alt]="product().title">
+<article
+  class="product-card transition-transform duration-300 ease-out hover:-translate-y-1 hover:shadow-soft"
+>
+  <img [src]="product().image" [alt]="product().title" />
   <div class="product-body">
     <p class="eyebrow">{{ product().eyebrow }}</p>
     <h3>{{ product().title }}</h3>
     <p>{{ product().copy }}</p>
-    <a href="#contact" [attr.aria-label]="'Ask about ' + product().title">Explore</a>
+    <a href="#contact" [attr.aria-label]="'Ask about ' + product().title"
+      >Explore</a
+    >
   </div>
 </article>

@@ -1,10 +1,18 @@
 <section class="contact-section" id="contact">
   <div>
-    <p class="eyebrow">Get in touch</p>
+    <p class="eyebrow">
+      Get in touch -
+      <a
+        href="tel:9686030405"
+        class="inline-flex items-center gap-1.5 px-3 py-1 rounded-md text-gold font-bold underline decoration-2 underline-offset-2 bg-gold bg-opacity-10 hover:bg-opacity-20 hover:shadow-lg hover:shadow-gold/40 transition-all duration-300 cursor-pointer"
+        title="Click to call: +91 9686030405"
+        >☎️ 9686030405</a
+      >
+    </p>
     <h2>Tell us about your project.</h2>
     <p>
-      Share the space type, preferred finish, and approximate quantity. We will prepare
-      a door-set recommendation for your home or project site.
+      Share the space type, preferred finish, and approximate quantity. We will
+      prepare a door-set recommendation for your home or project site.
     </p>
   </div>
 
@@ -16,7 +24,7 @@
         [value]="inquiry.inquiry().name"
         (input)="inquiry.updateInquiry({ name: textValue($event) })"
         placeholder="Your name"
-      >
+      />
     </label>
     <label>
       Phone or email
@@ -25,7 +33,7 @@
         [value]="inquiry.inquiry().contact"
         (input)="inquiry.updateInquiry({ contact: textValue($event) })"
         placeholder="+91 98765 43210"
-      >
+      />
     </label>
     <label>
       Project type
@@ -35,7 +43,7 @@
         (change)="inquiry.updateInquiry({ project: textValue($event) })"
       >
         @for (space of catalog.spaces(); track space.name) {
-          <option [value]="space.name">{{ space.name }}</option>
+        <option [value]="space.name">{{ space.name }}</option>
         }
       </select>
     </label>

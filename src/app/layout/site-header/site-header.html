@@ -1,12 +1,12 @@
 <header class="site-header">
   <a class="brand" href="#top" aria-label="DoorCraft Studio home">
     <span class="brand-mark"></span>
-    <span>DoorCraft Studio</span>
+    <span>Door-Studio</span>
   </a>
 
   <nav aria-label="Primary navigation">
     @for (item of catalog.navItems(); track item) {
-      <a [href]="'#' + item.toLowerCase()">{{ item }}</a>
+    <a [href]="'#' + item.toLowerCase()">{{ item }}</a>
     }
   </nav>
 

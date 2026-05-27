@@ -1,0 +1,29 @@
+﻿node.exe : npm verbose cli C:\Program Files\nodejs\node.exe C:\Program 
+Files\nodejs\node_modules\npm\bin\npm-cli.js
+At line:1 char:1
++ & "C:\Program Files\nodejs/node.exe" "C:\Program Files\nodejs/node_mo ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (npm verbose cli...\bin\npm-cli.js 
+   :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+npm info using npm@10.9.8
+npm info using node@v22.22.3
+npm verbose title npm install
+npm verbose argv "install" "--no-progress" "--loglevel" "verbose"
+npm verbose logfile logs-max:10 dir:C:\Users\Abdul 
+Qadir\AppData\Local\npm-cache\_logs\2026-05-25T11_08_10_345Z-
+npm verbose logfile C:\Users\Abdul 
+Qadir\AppData\Local\npm-cache\_logs\2026-05-25T11_08_10_345Z-debug-0.log
+npm http fetch GET https://registry.npmjs.org/@angular%2fanimations attempt 1 
+failed with UNABLE_TO_VERIFY_LEAF_SIGNATURE
+npm http fetch GET https://registry.npmjs.org/@angular%2fanimations attempt 2 
+failed with UNABLE_TO_VERIFY_LEAF_SIGNATURE
+npm http fetch GET https://registry.npmjs.org/@angular%2fanimations attempt 3 
+failed with UNABLE_TO_VERIFY_LEAF_SIGNATURE
+npm http fetch GET 200 https://registry.npmjs.org/@angular%2fanimations 
+70215ms (cache stale)
+npm http fetch GET https://registry.npmjs.org/@angular%2fcore attempt 1 failed 
+with UNABLE_TO_VERIFY_LEAF_SIGNATURE
+npm http fetch GET https://registry.npmjs.org/@angular%2fcore attempt 2 failed 
+with UNABLE_TO_VERIFY_LEAF_SIGNATURE
